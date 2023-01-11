@@ -8,7 +8,7 @@
 
 ## Algorithm
 
-### Sort(정렬)
+### Sort(정렬 알고리즘)
 
 1. Bubble Sort
 
@@ -24,7 +24,7 @@
 
 7. Count Sort
 
-### Search
+### Search(탐색 알고리즘)
 
 1. Sequential Search
 
