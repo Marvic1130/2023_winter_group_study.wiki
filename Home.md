@@ -1,1 +1,8 @@
-Welcome to the 2023_winter_group_study wiki!
+# 2023년 겨울방학 기술면접 스터디 Wiki
+
+## 주제
+
+1. 자료구조
+2. 알고리즘
+3. ETC
+
