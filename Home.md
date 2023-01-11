@@ -56,6 +56,26 @@
 
 4. Heap Sort
 
+문제 풀이
+
+백준 알고리즘
+
+[2750 수 정렬하기](https://www.acmicpc.net/problem/2750)
+
+[10817 세 수](https://www.acmicpc.net/problem/10817)
+
+[2751 수 정렬하기2](https://www.acmicpc.net/problem/2751)
+
+[11399 ATM](https://www.acmicpc.net/problem/11399)
+
+[10989 수 정렬하기3](https://www.acmicpc.net/problem/10989)
+
+[1427 소트인사이드](https://www.acmicpc.net/problem/1427)
+
+[2587 대표값2](https://www.acmicpc.net/problem/2587)
+
+[11650 좌표 정렬하기](https://www.acmicpc.net/problem/11650)
+
 ### 3주차
 
 2023년 1월 9일 ~ 
