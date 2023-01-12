@@ -56,9 +56,13 @@
 
 2. Merge Sort
 
-3. Heap
+3. Stack
 
-4. Heap Sort
+4. Queue
+
+5. Heap
+
+6. Heap Sort
 
 문제 풀이
 
