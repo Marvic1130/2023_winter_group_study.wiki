@@ -15,7 +15,7 @@ LIFO(Last In First Out, 후입선출): 가장 나중에 들어온 것이 가장 
 top 변수의 초기값은 0으로 설정하고, 데이터가 들어올 때마다 stack[top]에 저장 및 top 값을 증가시킨다.
 
 
-2.is_empty
+2.is_empty 함수
 
 함수 스택이 비어있는지 검사하는 함수이다.
 
