@@ -18,3 +18,24 @@ int n = sizeof(arr) / sizeof(arr[0]); //7
 
 ```
 
+# Array list (동적 배열)
+
+## Array list(동적 배열)란?
+
+동적으로 크기가 조정되는 배열이다.
+한번 생성하면 크기가 고정되는 배열과 다르게 부족한 공간을 자동으로 늘려주는 선형리스트이다.
+
+## 코드
+
+```java
+
+ArrayList<Integer> list = new ArrayList<>();
+
+list.add(1); // 1 삽입
+list.add(3);
+list.add(1, 2); // 	index 1에 2 추가
+
+System.out.println(list);
+
+```
+
