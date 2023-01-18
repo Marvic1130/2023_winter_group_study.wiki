@@ -43,18 +43,18 @@ System.out.println(list);
 
 ```
 
-#Linked list
+# Linked list
 
-##Linked list란?
+## Linked list란?
 
 연속적인 메모리 위치에 저장되지 않는 선형데이터 구조이다.
 
 코드에 정의되지 않은 로직 즉, 사용자로 부터 Node를 생성하라는 요청을 받았을 때 메모리를 Heap 영역에 공간을 할당하고 그 할당된 메모리를 기존 리스트에 붙이거나, 기존의 노드를 삭제하는 것이다.
 
-##구현 
+## 구현 
 1. 간단한 Single Linked List 만들기 
 
-##코드
+## 코드
 
 ```c
 
