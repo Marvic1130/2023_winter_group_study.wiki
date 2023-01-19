@@ -20,7 +20,7 @@
 
 ## 코드
 
-''' Python
+``` Python
 list_a = [5,23,56,26,89,11,84,223,10]
 
 def merge_sort(arr):
@@ -67,5 +67,5 @@ def merge_sort(arr):
 merge_sort(list_a)
 print(list_a)
 
-'''
+```
 
