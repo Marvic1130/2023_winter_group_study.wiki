@@ -76,3 +76,19 @@ print(list_a)
 병합정렬 : 영역을 쪼갤 수 있을 만큼 쪼갬(mergeSort) → 정렬(merge)
 
 병합정렬은 순차적인 비교로 정렬을 진행하므로, LinkedList의 정렬이 필요할 떄 사용하면 효율적이다.
+
+LinkedList는 삽입, 삭제 연산에서 유용하지만 접근 연산에서는 비효율적이기때문에 임의로 접근하는 퀵정렬을 활용하면 오버헤드 발생이 증가하게 된다.
+
+## 시간복잡도
+<html>
+<body>
+<!--StartFragment-->
+
+평균 | 최선 | 최악
+-- | -- | --
+Θ(nlogn) | Ω(nlogn) | O(nlogn)
+
+
+<!--EndFragment-->
+</body>
+</html>
