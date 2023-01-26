@@ -12,7 +12,7 @@
 
 1. [Bubble Sort](https://github.com/Marvic1130/2023_winter_group_study/wiki/Bubble-Sort-(거품정렬))
 
-2. Selection Sort
+2. [Selection Sort](https://github.com/Marvic1130/2023_winter_group_study/wiki/Selection-Sort-(선택정렬))
 
 3. Insertion Sort
 
@@ -46,11 +46,11 @@
 
 1. [Bubble Sort](https://github.com/Marvic1130/2023_winter_group_study/wiki/Bubble-Sort-(거품정렬))
 
-2. Selection Sort
+2. [Selection Sort](https://github.com/Marvic1130/2023_winter_group_study/wiki/Selection-Sort-(선택정렬))
 
-3. Insertion Sort
+3. [Insertion Sort](https://github.com/Marvic1130/2023_winter_group_study/wiki/Insertion-Sort(삽입-정렬))
 
-3. Array, Array list, linked list
+3. [Array, Array list, linked list](https://github.com/Marvic1130/2023_winter_group_study/wiki/Array,-Array-list,-linked-list)
 
 ### 2주차
 
