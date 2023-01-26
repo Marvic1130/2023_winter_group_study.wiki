@@ -148,6 +148,8 @@
 
 Tree
 
+>[11725 트리의 부모찾기](https://www.acmicpc.net/problem/11725)
+
 >[1991 트리 순회](https://www.acmicpc.net/problem/1991)
 
 >[5639 이진 검색 트리](https://www.acmicpc.net/problem/5639)
