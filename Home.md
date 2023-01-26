@@ -44,7 +44,7 @@
 
 2022년 12월 26일 ~ 2023년 1월 1일
 
-1. Bubble Sort
+1. [Bubble Sort](https://github.com/Marvic1130/2023_winter_group_study/wiki/Bubble-Sort-(거품정렬))
 
 2. Selection Sort
 
