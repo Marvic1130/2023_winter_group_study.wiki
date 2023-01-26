@@ -160,4 +160,4 @@ DFS & BFS
 
 >[24444 알고리즘 수업- 너비 우선 탐색1](https://www.acmicpc.net/problem/24444)
 
->[24445 알고리즘 수업- 너비 우선 탐색1](https://www.acmicpc.net/problem/24445)
+>[24445 알고리즘 수업- 너비 우선 탐색2](https://www.acmicpc.net/problem/24445)
